@@ -1,6 +1,6 @@
 {
- "updated": "24.11.2026",
- "updatedISO": "2026-11-24",
+ "updated": "15.12.2026",
+ "updatedISO": "2026-12-15",
  "nextBoiISO": "2027-01-04",
  "boi": {
   "rate": 3.25,
@@ -19,17 +19,17 @@
   "src": "https://simplecalc.co.il/guides/mortgage-rates/"
  },
  "cpi": {
-  "month": "אוקטובר 2026",
-  "mom": -0.1,
-  "yoy": 1.1,
-  "housingYoy": -1.5,
-  "published": "16.11.2026",
+  "month": "נובמבר 2026",
+  "mom": -0.2,
+  "yoy": 1.4,
+  "housingYoy": -0.7,
+  "published": "15.12.2026",
   "src": "https://www.cbs.gov.il/he/Pages/default.aspx"
  },
  "construction": {
-  "month": "אוקטובר 2026",
+  "month": "נובמבר 2026",
   "mom": 0.4,
-  "ytd": 3.2,
+  "ytd": 3.7,
   "monthly": [
    0.1,
    0.2,
@@ -40,6 +40,7 @@
    -0.1,
    0.4,
    0.1,
+   0.4,
    0.4
   ],
   "src": "https://www.cbs.gov.il/he/Pages/default.aspx"
