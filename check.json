@@ -1,0 +1,16 @@
+{
+ "checkedAt": "2027-01-02T09:39:04+00:00",
+ "ok": true,
+ "problems": [],
+ "changed": false,
+ "marketUpdatedISO": "2026-12-30",
+ "boi": {
+  "rate": 3.25,
+  "prev": 3.25,
+  "date": "30.12.2026",
+  "dateISO": "2026-12-30",
+  "next": "4.1.2027",
+  "src": "https://www.boi.org.il/"
+ },
+ "prime": 4.75
+}
